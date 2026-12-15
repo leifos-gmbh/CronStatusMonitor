@@ -6,7 +6,7 @@ CronStatusMonitor is a cron-job plugin to identify if active cron-jobs crashed a
 
 **Maximum ILIAS Version:** 7.999
 
-**Responsible Developer:** Thomas Famula - famula AT leifos.com
+**Contact:** leifos GmbH - info AT leifos.com
 
 **Supported Languages:** German, English
 
