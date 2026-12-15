@@ -8,7 +8,7 @@ otherwise report an error status.
 
 **Maximum ILIAS Version:** 10.999
 
-**Responsible Developer:** Thomas Famula - famula AT leifos.com
+**Contact:** leifos GmbH - info AT leifos.com
 
 **Supported Languages:** German, English
 
